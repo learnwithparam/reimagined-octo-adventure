@@ -9,10 +9,11 @@ install: ## Install dependencies using uv
 	@echo "📦 Installing dependencies..."
 	@uv sync
 
-setup-data: ## Download data and initialize the database
+setup: install setup-data ## Install deps, download data, and init db
+
+setup-data: ## Download data
 	@echo "⬇️ Downloading data..."
 	@uv run python download_data.py
-	@$(MAKE) init-db
 
 up: ## Start PostgreSQL via Docker Compose
 	@echo "🐳 Starting PostgreSQL container..."

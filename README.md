@@ -52,14 +52,18 @@ cd lwp-workshops/sql-masterclass
 # 2. Prepare the environment (downloads data, sets up python dependencies)
 make setup
 
-# 3. Start the PostgreSQL database (Background container)
+# 3. Start the PostgreSQL database and Adminer UI (Background containers)
 make up
 
 # 4. Load the 100k+ rows of E-Commerce data into PostgreSQL
 make init-db
 
 # 5. Connect and start learning!
-# Connect using any visual client (DBeaver, DataGrip) via:
+# We provide Adminer, a lightweight web-based database explorer.
+# Go to: http://localhost:8080
+# System: PostgreSQL | Server: postgres | Username: postgres | Password: masterclass | Database: ecommerce
+
+# Or connect using any visual client (DBeaver, DataGrip) via:
 # Host: localhost | Port: 5439 | User: postgres | Pass: masterclass | DB: ecommerce
 # Or connect via CLI:
 docker exec -it sql-masterclass-db psql -U postgres -d ecommerce
