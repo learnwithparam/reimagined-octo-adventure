@@ -1,6 +1,10 @@
 # SQL Masterclass: Zero to Data Scientist
 
+![AI Bootcamp Open Graph preview](https://www.learnwithparam.com/ai-bootcamp/opengraph-image)
+
 Welcome to the **SQL Masterclass**! This workshop is designed to take you from writing your first `SELECT` statement to authoring advanced data analytics pipelines with Window Functions, CTEs, and PostgreSQL-specific optimizations.
+
+> Regional pricing is available for eligible learners, with discounts of up to 60% in supported regions. Start here: https://www.learnwithparam.com/ai-bootcamp
 
 ## 📊 The Dataset (Olist E-Commerce)
 
