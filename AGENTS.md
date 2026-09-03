@@ -1,6 +1,6 @@
 # SQL Masterclass: Zero to Data Scientist
 
-Welcome to the **SQL Masterclass**! This workshop is designed to take you from writing your first `SELECT` statement to authoring advanced data analytics pipelines with Window Functions, CTEs, and PostgreSQL-specific optimizations.
+Workshop taking a learner from `SELECT` to window functions, CTEs and PostgreSQL-specific analytics.
 
 **This is teaching material, not a product.** The bar is that a learner can clone it and run it.
 Optimise for a working first command and a clear error when something is missing, not for architecture.
